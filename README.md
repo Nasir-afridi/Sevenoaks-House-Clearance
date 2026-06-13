@@ -4,7 +4,7 @@ This project showcases a fully customized WordPress website developed for SevenT
 
 Featuring a clean, modern design and intuitive navigation, the website highlights house clearance services, property cleanouts, rubbish removal, and customer support while creating a professional online presence that builds trust and encourages inquiries.
 
-**Explore The Live Website:** https://seventemp.zeestmedia.com/
+**Explore The Live Website:** https://sevenoakshouseclearance.co.uk/
 
 ---
 
